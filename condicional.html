@@ -1,0 +1,27 @@
+<html>
+  <head>
+    <title>calcular bonos de salário de um funcionário</title>
+    <script></script>
+    </script>
+  </head>
+  <body>
+    <h1>Calcular Bônus de Salário</h1>
+    <input type="number" id="tarefas" placeholder="Digite o número de tarefas feitas">
+    <button onclick="calcularBonusTarefas()">Calcular Bônus por Tarefas</button>
+    <p id="resultadoTarefas"></p>
+    <script>
+
+      function calcularBonusTarefas() {
+        let tarefas = parseInt(document.getElementById('tarefas').value);
+        let bonus = tarefas * 100.00 / 5; // Bônus de R$ 100,00 a cada 5 tarefas
+        document.getElementById('resultadoTarefas').innerText = 'O bônus por tarefas é: R$ ' + bonus.toFixed(2);
+      }
+
+      function calcularBonus() {
+        let salario = parseFloat(document.getElementById('salario').value);
+        let bonus = salario * 0.30; // Bônus de 30% do salário
+        document.getElementById('resultado').innerText = 'O bônus de salário é: R$ ' + bonus.toFixed(2);
+      }
+    </script>
+  </body> 
+</html>

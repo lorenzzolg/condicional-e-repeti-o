@@ -1,0 +1,42 @@
+<html>
+  <head>
+    <title>tela de login</title>
+    <script>
+    </script>
+  </head>
+   <input type="text" id="username" placeholder="Digite seu nome de usuário">
+   <button onclick="verificarLogin()">Verificar Login</button>
+   <p id="resultadoLogin"></p>
+   <input type="password" id="senha" placeholder="Digite sua senha">
+   <button onclick="verificarLogin()">Verificar Login</button>
+
+    <p id="resultadoLogin"></p>
+   
+    <script>
+      function verificarLogin() {
+        let username = document.getElementById('username').value;
+        let senha = document.getElementById('senha').value;
+        if (username === 'admin' && senha === '1234') {
+        document.getElementById('resultadoLogin').innerText = 'Login bem-sucedido!';
+        } else {
+          document.getElementById('resultadoLogin').innerText = 'Login mal-sucedido. Tente novamente.';
+        }
+      }
+       div = mensagemSucesso = document.getElementById('resultadoLogin');
+
+
+      function verificarLogin() {
+        let username = document.getElementById('username').value;
+        let senha = document.getElementById('senha').value;
+        if (username === 'admin' && senha === '1234') {
+          document.getElementById('resultadoLogin').innerText = 'Login bem-sucedido!';
+        } else {
+          document.getElementById('resultadoLogin').innerText = 'Login mal-sucedido. Tente novamente.';
+        }
+      }
+    </script>
+  <body>
+    <h1>Tela de Login</h1>
+  
+  </body>
+</html>
